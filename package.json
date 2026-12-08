@@ -1,0 +1,9 @@
+{
+  "name": "origami-experience-root",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix origami-app run dev",
+    "build": "npm --prefix origami-app run build",
+    "preview": "npm --prefix origami-app run preview"
+  }
+}
